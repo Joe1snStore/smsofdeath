@@ -30,7 +30,7 @@ jobs:
 
     - name: Build APK
       run: |
-        cd ${{ github.workspace }}/smsofdeath
+        cd ${{ github.workspace }}/
         echo "sdk.dir=${ANDROID_HOME}" > local.properties
         chmod 755 gradlew
         ./gradlew assembleDebug --no-daemon
